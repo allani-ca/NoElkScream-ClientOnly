@@ -1,0 +1,16 @@
+{
+  "Type": "Code",
+  "Name": "No Elk Screams (Client)",
+  "ModID": "noelkscreamsclient",
+  "Version": "1.0.0",
+  "Description": "Client-side suppression of elk-named sound assets.",
+  "Authors": [
+    "Lani"
+  ],
+  "Side": "Client",
+  "RequiredOnClient": true,
+  "RequiredOnServer": false,
+  "Dependencies": {
+    "game": ""
+  }
+}
